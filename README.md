@@ -1,4 +1,4 @@
-# -BloodMNIST_Gen_Model
+# BloodMNIST_Gen_Model
 Comparative Study of VAE and GAN for Synthetic Blood Cell Image Generation
 Comparative Analysis of Fully Connected VAE and GAN for Medical Image Generation using BloodMNIST
 
